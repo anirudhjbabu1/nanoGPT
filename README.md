@@ -1,2 +1,2 @@
 # nanoGPT
-Implementation of nano gpt by Andrej Karpathy 
+Implementation of NanoGPT by Andrej Karpathy 
